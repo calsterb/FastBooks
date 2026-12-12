@@ -2,6 +2,10 @@
 
 Invoicing and bookkeeping for a one-person contracting business. Runs only on this PC; no account, no cloud, no packages to install.
 
+> **Not tax advice.** FastBooks organizes your records and estimates; it doesn't replace an accountant. Tax rules, IRS mileage rates and Schedule C line numbers change. Check them yourself before you file.
+>
+> **Personal project.** I built this for my own business and share it as-is under the [MIT License](LICENSE). Issues and pull requests are welcome but may not get a response.
+
 ## Start
 
 Double-click `FastBooks.cmd`. Needs Node.js 24 or newer. Keep the small console window open while you work; close it to quit.
