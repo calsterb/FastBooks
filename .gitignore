@@ -1,0 +1,30 @@
+# Your books: database, backups, receipts, contracts, documents.
+# Never commit these - they hold real financial and client data.
+data/
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# Exports and generated invoices saved into the project by hand
+*.csv
+*.pdf
+
+# Secrets and local settings
+.env
+.env.*
+.claude/settings.local.json
+
+# Dependencies and logs
+node_modules/
+npm-debug.log*
+*.log
+
+# Editor and OS files
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini

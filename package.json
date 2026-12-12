@@ -1,0 +1,12 @@
+{
+  "name": "fastbooks",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Local invoicing and bookkeeping for a sole proprietor contractor",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "start": "node src/main.js",
+    "test": "node --test"
+  }
+}

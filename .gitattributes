@@ -1,0 +1,6 @@
+* text=auto
+# Shell scripts run on Linux and break with Windows line endings
+*.sh text eol=lf
+# Binary files
+*.png binary
+*.ico binary

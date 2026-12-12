@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>FastBooks</title>
+<link rel="icon" href="/icon.svg">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/icon-180.png">
+<meta name="theme-color" content="#1f5c46">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="FastBooks">
+<link rel="stylesheet" href="/style.css">
+<script type="module" src="/app.js"></script>
+</head>
+<body>
+<nav id="menu" aria-label="Main">
+  <a class="brand" href="#/"><img src="/icon.svg" alt="" width="26" height="26">FastBooks</a>
+  <a href="#/" data-nav="">Dashboard</a>
+  <a href="#/time" data-nav="time">Time</a>
+  <a href="#/invoices" data-nav="invoices">Invoices</a>
+  <a href="#/income" data-nav="income">Other income</a>
+  <a href="#/expenses" data-nav="expenses">Expenses</a>
+  <a href="#/mileage" data-nav="mileage">Mileage</a>
+  <a href="#/clients" data-nav="clients">Clients</a>
+  <a href="#/jobs" data-nav="jobs">Jobs</a>
+  <a href="#/contracts" data-nav="contracts">Contracts</a>
+  <a href="#/reports" data-nav="reports">Reports</a>
+  <a href="#/settings" data-nav="settings">Settings</a>
+</nav>
+<main id="main" tabindex="-1"></main>
+<nav class="tabbar" aria-label="Shortcuts">
+  <a href="#/" data-nav=""><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg>Home</a>
+  <a href="#/time" data-nav="time"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Time</a>
+  <a href="#/invoices" data-nav="invoices"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2zM9 8h6M9 12h6"/></svg>Invoices</a>
+  <a href="#/expenses" data-nav="expenses"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18M7 15h4"/></svg>Expenses</a>
+  <button type="button" id="more" aria-expanded="false" aria-controls="menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>More</button>
+</nav>
+<dialog id="dialog"></dialog>
+<div id="toast" role="status"></div>
+<div id="tip" hidden></div>
+</body>
+</html>
